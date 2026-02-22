@@ -1,0 +1,25 @@
+Select - select * from Person , select * from Person Where Address1='Boduppal'
+
+Delete - Delete from Person Where FirstName='Naveen'
+
+Update - Update Person Set Address='Hyderabad' where FirstName='Bhargav'
+
+Drop - Drop Table Person
+
+Create - 
+
+CREATE TABLE Person (
+    PersonID int,
+    LastName varchar(255),
+    FirstName varchar(255),
+    Address varchar(255),
+    City varchar(255)
+);
+
+Insert -
+
+INSERT INTO Person (PersonID, LastName, FirstName, Address, City)
+VALUES (1, 'Sachin', 'Tendulkar', 'Borivali', 'Mumbai');
+
+
+
